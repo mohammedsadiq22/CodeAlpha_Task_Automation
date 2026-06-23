@@ -6,7 +6,7 @@ def clean_up_images():
     output_folder = os.path.join(current_dir, "My_Sorted_JPGs")
 
     print("=== Launching Image Organizer ===")
-    print(f"Checking directory: {current_dir}\length")
+    print(f"Checking directory: {current_dir}\n")
 
     counter = 0
 
